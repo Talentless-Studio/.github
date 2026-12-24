@@ -1,8 +1,27 @@
 ![Talentless Studio](https://raw.githubusercontent.com/Talentless-Studio/.github/main/profile/skyline.png)
 
-We build games in Kazakhstan and open-source the tools we use to review decisions and test translations.
+We build games and developer tools in Kazakhstan. Our open-source projects cover UI automation, audio processing and localization.
 
-## [Talentless Council](https://github.com/talentlesssghoul/talentless-council)
+## Engineering notes
+
+- [When a browser agent sees the same button on a different record](https://dev.to/talentlessstudio/when-a-browser-agent-sees-the-same-button-on-a-different-record-34j1) · Reproduce a stale target in six lines of JavaScript or less.
+- [One limiter, five ways to split a buffer](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md) · Check whether an audio processor behaves differently at a block boundary.
+
+## UI automation
+
+**[Talentless Control](https://github.com/Talentless-Studio/talentless-control)** · Three buttons changed on a screen of thirty. [Run a Python example](https://github.com/Talentless-Studio/talentless-control/blob/main/demo.py) to see the three lines our Freefall fork sends about them. No screen permissions required.
+
+**[Talentless Browser](https://github.com/Talentless-Studio/talentless-browser)** · [Open the offline inbox](https://github.com/Talentless-Studio/talentless-browser/releases/download/v0.1.0/demo.html), fix a fictional bug and compare the before and after snapshots. This release contains the DOM reader and demo.
+
+## Audio
+
+**[Pult](https://github.com/Talentless-Studio/pult)** · Write a processing chain as a command. Explore 19 Rust audio modules, run the mixer or [test a limiter](https://github.com/Talentless-Studio/pult/blob/main/modules/limiter/tests/standard.rs) without opening a DAW.
+
+**[NIH-plug patches](https://github.com/Talentless-Studio/nih-plug)** · Inspect downstream changes for plugin developers, including how a live process call can tell when a host switches to offline rendering. [Changes and credits](https://github.com/Talentless-Studio/nih-plug/blob/main/CREDITS.md).
+
+## Review and localization
+
+### [Talentless Council](https://github.com/talentlesssghoul/talentless-council)
 
 **Does a command-line tool need a desktop app?** Three reviewers disagree. Pick the argument you trust, follow it back to the original proposal, then reveal the authors. Did the final decision address your biggest concern?
 
@@ -10,7 +29,7 @@ We build games in Kazakhstan and open-source the tools we use to review decision
 
 The demo is a single HTML file with scripted replies. Open it in a browser. No account or API key needed.
 
-## [locqa](https://github.com/talentlesssghoul/locqa)
+### [locqa](https://github.com/talentlesssghoul/locqa)
 
 **Why does the game call every player “name”?** Flutter can build a translation with a missing placeholder. locqa checks ARB files before release, with extra rules for Kazakh.
 
