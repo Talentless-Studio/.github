@@ -4,6 +4,8 @@ We build games and developer tools in Kazakhstan. Our open-source projects cover
 
 ## Engineering notes
 
+- [Сколько места занимает казахский текст в окне языковой модели](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.md) · 488 parallel passages and a [90-question dataset](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.csv) (RU).
+- [Почему у кассеты в Изнанке пустует сторона Б](https://github.com/Talentless-Studio/.github/blob/main/engineering/iznanka-tape.md) · How two listeners share a playback position (RU, 18+).
 - [When a browser agent sees the same button on a different record](https://dev.to/talentlessstudio/when-a-browser-agent-sees-the-same-button-on-a-different-record-34j1) · Reproduce a stale target in six lines of JavaScript or less.
 - [One limiter, five ways to split a buffer](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md) · Check whether an audio processor behaves differently at a block boundary.
 
