@@ -1,10 +1,12 @@
 ![Talentless Studio](https://raw.githubusercontent.com/Talentless-Studio/.github/main/profile/skyline.png)
 
-We build games and developer tools in Kazakhstan. Our open-source projects cover UI automation, audio processing and localization.
+Talentless Studio is a software studio in Almaty, Kazakhstan. We build apps, websites, CRM and games to order, and we make products of our own: the dating app [Iznanka](https://iznanka.me/), [12 browser games](https://talentless.studio/en/games/) on Playgama and the talentless channel ([@talentlesssghoul](https://talentless.studio/en/talentlesssghoul/)).
+
+Our open-source projects cover UI automation, audio processing and localization. [About the studio](https://talentless.studio/en/) · [All projects](https://talentless.studio/en/open-source/) · [Research notes](https://talentless.studio/en/research/)
 
 ## Engineering notes
 
-- [Сколько места занимает казахский текст в окне языковой модели](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.md) · 488 parallel passages and a [90-question dataset](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.csv) (RU).
+- [Сколько места занимает казахский текст в окне языковой модели](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.md) · 488 parallel passages and a [90-question dataset](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.csv) (RU, [English](https://talentless.studio/en/research/kazakh-tokens/)).
 - [Почему у кассеты в Изнанке пустует сторона Б](https://github.com/Talentless-Studio/.github/blob/main/engineering/iznanka-tape.md) · How two listeners share a playback position (RU, 18+).
 - [When a browser agent sees the same button on a different record](https://dev.to/talentlessstudio/when-a-browser-agent-sees-the-same-button-on-a-different-record-34j1) · Reproduce a stale target in six lines of JavaScript or less.
 - [One limiter, five ways to split a buffer](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md) · Check whether an audio processor behaves differently at a block boundary.
