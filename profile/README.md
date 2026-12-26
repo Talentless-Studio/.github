@@ -6,6 +6,7 @@ Our open-source projects cover UI automation, audio processing and localization.
 
 ## Engineering notes
 
+- [Why a second render hid a limiter bug](https://github.com/Talentless-Studio/.github/blob/main/engineering/vst3-mode.md)
 - [Сколько места занимает казахский текст в окне языковой модели](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.md) · 488 parallel passages and a [90-question dataset](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.csv) (RU, [English](https://talentless.studio/en/research/kazakh-tokens/)).
 - [Почему у кассеты в Изнанке пустует сторона Б](https://github.com/Talentless-Studio/.github/blob/main/engineering/iznanka-tape.md) · How two listeners share a playback position (RU, 18+).
 - [When a browser agent sees the same button on a different record](https://dev.to/talentlessstudio/when-a-browser-agent-sees-the-same-button-on-a-different-record-34j1) · Reproduce a stale target in six lines of JavaScript or less.
