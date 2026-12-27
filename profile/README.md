@@ -2,7 +2,13 @@
 
 Talentless Studio is a software studio in Almaty, Kazakhstan. We build apps, websites, CRM and games to order, and we make products of our own: the dating app [Iznanka](https://iznanka.me/), [12 browser games](https://talentless.studio/en/games/) on Playgama and the talentless channel ([@talentlesssghoul](https://talentless.studio/en/talentlesssghoul/)).
 
-Our open-source projects cover UI automation, audio processing and localization. [About the studio](https://talentless.studio/en/) · [All projects](https://talentless.studio/en/open-source/) · [Research notes](https://talentless.studio/en/research/)
+Our open-source projects cover Kazakh language technology, UI automation, audio and localization. [About the studio](https://talentless.studio/en/) · [All projects](https://talentless.studio/en/open-source/) · [Research notes](https://talentless.studio/en/research/)
+
+## [Kazakh LLM Lab](https://github.com/talentlesssghoul/kazakh-llm-lab)
+
+How many Kazakh passages fit in 128 tokens? Out of 488, **52** fit with Qwen3.5-4B and **353** with ISSAI’s optimized tokenizer. [Download the offline comparison](https://github.com/talentlesssghoul/kazakh-llm-lab/releases/latest/download/compare.html) to change the budget or choose another tokenizer. [Қазақша](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/README.kk.md) · [English](https://github.com/talentlesssghoul/kazakh-llm-lab) · [Русский](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/README.ru.md)
+
+The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/METHODS.md#reading-and-instruction-language) uses 300 Kazakh questions. Change only the instruction language and see which answers improved and which got worse.
 
 ## Engineering notes
 
@@ -13,13 +19,19 @@ Our open-source projects cover UI automation, audio processing and localization.
 - [When a browser agent sees the same button on a different record](https://dev.to/talentlessstudio/when-a-browser-agent-sees-the-same-button-on-a-different-record-34j1) · Reproduce a stale target in six lines of JavaScript or less.
 - [One limiter, five ways to split a buffer](https://github.com/Talentless-Studio/.github/blob/main/engineering/audio.md) · Check whether an audio processor behaves differently at a block boundary.
 
+## [Almaty 3D](https://github.com/Talentless-Studio/almaty-3d)
+
+[Explore Almaty at night](https://talentless-studio.github.io/almaty-3d/) or search for a street by its former name. The browser renders the buildings, streets and mountains from OpenStreetMap data. [Қазақша](https://github.com/Talentless-Studio/almaty-3d/blob/main/README.kk.md)
+
 ## UI automation
 
 **[Talentless Control](https://github.com/Talentless-Studio/talentless-control)** · Three buttons changed on a screen of thirty. [Run a Python example](https://github.com/Talentless-Studio/talentless-control/blob/main/demo.py) to see the three lines our Freefall fork sends about them. No screen permissions required.
 
 **[Talentless Browser](https://github.com/Talentless-Studio/talentless-browser)** · [Open the offline inbox](https://github.com/Talentless-Studio/talentless-browser/releases/download/v0.1.0/demo.html), fix a fictional bug and compare the before and after snapshots. This release contains the DOM reader and demo.
 
-## Audio
+## Audio and subtitles
+
+**[Cue Gap](https://github.com/Talentless-Studio/cue-gap)** · Three source cues and two translated cues. The first two were merged. The last 1.2 seconds went missing. Check the SRT files offline with Python.
 
 **[Pult](https://github.com/Talentless-Studio/pult)** · Write a processing chain as a command. Explore 19 Rust audio modules, run the mixer or [test a limiter](https://github.com/Talentless-Studio/pult/blob/main/modules/limiter/tests/standard.rs) without opening a DAW.
 
