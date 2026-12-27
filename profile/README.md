@@ -21,7 +21,7 @@ The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob
 
 ## [Almaty 3D](https://github.com/Talentless-Studio/almaty-3d)
 
-[Explore Almaty at night](https://talentless-studio.github.io/almaty-3d/) or search for a street by its former name. The browser renders the buildings, streets and mountains from OpenStreetMap data. [Қазақша](https://github.com/Talentless-Studio/almaty-3d/blob/main/README.kk.md)
+[Explore Almaty at night](https://almaty.talentless.studio/) or search for a street by its former name. The browser renders the buildings, streets and mountains from OpenStreetMap data. [Қазақша](https://github.com/Talentless-Studio/almaty-3d/blob/main/README.kk.md)
 
 ## UI automation
 
