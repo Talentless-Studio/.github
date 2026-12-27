@@ -12,6 +12,7 @@ The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob
 
 ## Engineering notes
 
+- [One Letter Changes the Route. One Colon Changes the Ranking.](https://talentless.studio/en/research/kazakh-direction/) · Kazakh retrieval study · [Demo](https://huggingface.co/spaces/talentlesssghoul/kazakh-direction) · [Code and data](https://github.com/talentlesssghoul/kazakh-direction) · [Қазақша](https://talentless.studio/kk/research/kazakh-direction/) · [Русский](https://talentless.studio/research/kazakh-direction/)
 - [When should a language model read the whole passage?](https://github.com/Talentless-Studio/.github/blob/main/engineering/glimmer-03.md) · Check 360 paired answers with a short Python script.
 - [Why a second render hid a limiter bug](https://github.com/Talentless-Studio/.github/blob/main/engineering/vst3-mode.md)
 - [Сколько места занимает казахский текст в окне языковой модели](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.md) · 488 parallel passages and a [90-question dataset](https://github.com/Talentless-Studio/.github/blob/main/engineering/kk-01.csv) (RU, [English](https://talentless.studio/en/research/kazakh-tokens/)).
