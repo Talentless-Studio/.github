@@ -12,6 +12,8 @@ The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob
 
 ## Engineering notes
 
+- [Strings against numbers in Node and Rust, and SQLite 3.54 planning cached queries again](https://github.com/Talentless-Studio/.github/tree/main/engineering/rust-node) · Two benchmarks to run on your machine · [Article in Russian](https://talentless.studio/research/rust-ili-node/)
+- [One 10-second scene, seven render stacks on a Mac](https://github.com/Talentless-Studio/.github/tree/main/engineering/mac-render) · Scene spec, every run and an encoder-only check · [Article in Russian](https://talentless.studio/research/dvizhki-video/)
 - [One Letter Changes the Route. One Colon Changes the Ranking.](https://talentless.studio/en/research/kazakh-direction/) · Kazakh retrieval study · [Demo](https://huggingface.co/spaces/talentlesssghoul/kazakh-direction) · [Code and data](https://github.com/talentlesssghoul/kazakh-direction) · [Қазақша](https://talentless.studio/kk/research/kazakh-direction/) · [Русский](https://talentless.studio/research/kazakh-direction/)
 - [When should a language model read the whole passage?](https://github.com/Talentless-Studio/.github/blob/main/engineering/glimmer-03.md) · Check 360 paired answers with a short Python script.
 - [Why a second render hid a limiter bug](https://github.com/Talentless-Studio/.github/blob/main/engineering/vst3-mode.md)
