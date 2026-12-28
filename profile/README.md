@@ -26,6 +26,10 @@ The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob
 
 [Explore Almaty at night](https://almaty.talentless.studio/) or search for a street by its former name. The browser renders the buildings, streets and mountains from OpenStreetMap data. [Қазақша](https://github.com/Talentless-Studio/almaty-3d/blob/main/README.kk.md)
 
+## [Astana 3D](https://github.com/Talentless-Studio/astana-3d)
+
+[Walk around Astana in winter](https://astana.talentless.studio/): 50,464 buildings, a guided walk and a blizzard you can switch on. It runs on the engine of Almaty 3D. [Қазақша](https://github.com/Talentless-Studio/astana-3d/blob/main/README.kk.md)
+
 ## UI automation
 
 **[Talentless Control](https://github.com/Talentless-Studio/talentless-control)** · Three buttons changed on a screen of thirty. [Run a Python example](https://github.com/Talentless-Studio/talentless-control/blob/main/demo.py) to see the three lines our Freefall fork sends about them. No screen permissions required.
