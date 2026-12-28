@@ -1,0 +1,10 @@
+[package]
+name = "reprepare"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { version = "=RUSQLITE", features = ["bundled"] }
+
+[profile.release]
+debug = false

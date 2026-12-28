@@ -1,0 +1,21 @@
+runtime	variant	median_us	best_us	worst_us	checksum
+node 24.14.1	strings	1007.4	993.6	1028.5	5195681
+node 24.14.1	numbers, float weights	26.0	25.7	26.9	5195681
+node 24.14.1	numbers, whole weights	32.2	31.6	32.7	5195681
+node 26.15.1	strings	477.7	449.9	503.4	5195681
+node 26.15.1	numbers, float weights	199.9	183.0	205.2	5195681
+node 26.15.1	numbers, whole weights	29.4	28.8	29.7	5195681
+rust	strings, std hasher	520.6	509.4	540.6	5195681
+rust	strings, ahash	264.7	251.6	272.0	5195681
+rust	numbers, float weights	24.9	24.3	26.7	5195681
+rust	numbers, whole weights	11.4	11.2	12.2	5195681
+node 24.14.1	strings	1040.5	1000.8	1084.7	5195681
+node 24.14.1	numbers, float weights	25.3	25.2	25.8	5195681
+node 24.14.1	numbers, whole weights	31.9	31.2	33.0	5195681
+node 26.15.1	strings	425.9	411.5	445.8	5195681
+node 26.15.1	numbers, float weights	188.6	181.3	196.9	5195681
+node 26.15.1	numbers, whole weights	29.9	29.4	30.8	5195681
+rust	strings, std hasher	528.9	524.4	539.0	5195681
+rust	strings, ahash	261.4	257.3	269.3	5195681
+rust	numbers, float weights	24.3	23.9	24.6	5195681
+rust	numbers, whole weights	11.2	11.1	11.6	5195681

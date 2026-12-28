@@ -1,0 +1,37 @@
+stack,encoder,fps,wall_s,startup_s,cpu_s,peak_rss_mb,mbit_s,psnr_f137_db
+"Python, CPU, 12 processes",x264,34.2,9.1,0.29,80.3,280,37.0,99.0
+"Python, CPU, 12 processes",vt,64.0,5.02,0.28,39.5,278,18.1,99.0
+"Python, CPU, 12 processes",none,88.8,3.72,0.29,33.3,279,,99.0
+"Python, CPU, 12 processes, effects on Metal",x264,47.5,6.92,0.55,59.2,247,37.0,106.5
+"Python, CPU, 12 processes, effects on Metal",vt,101.9,3.51,0.52,17.1,247,18.1,106.5
+"Python, CPU, 12 processes, effects on Metal",none,259.7,1.73,0.53,11.3,245,,106.5
+"Python, CPU, 6 processes, effects on Metal",x264,44.4,7.34,0.54,54.8,246,36.3,106.5
+"Python, CPU, 6 processes, effects on Metal",vt,110.8,3.28,0.52,13.1,247,20.3,106.5
+"Python, CPU, 6 processes, effects on Metal",none,200.8,2.07,0.53,8.1,245,,106.5
+"Python, CPU, 1 process",none,17.5,17.5,0.28,21.6,284,,99.0
+Python + Skia on GPU,x264,65.9,4.89,0.28,47.9,657,26.4,43.8
+Python + Skia on GPU,vt,137.9,2.52,0.29,4.7,171,17.5,43.8
+Python + Skia on GPU,none,154.1,2.28,0.28,4.0,169,,43.8
+"Python + Skia on GPU, MSAA",x264,68.3,4.74,0.29,47.0,678,26.1,39.5
+"Python + Skia on GPU, MSAA",vt,171.1,2.1,0.29,4.3,173,17.5,39.5
+"Python + Skia on GPU, MSAA",none,241.0,1.59,0.29,3.4,171,,39.5
+"Python + Skia on GPU, 2 processes",x264,60.9,5.44,0.46,48.4,452,28.2,43.8
+"Python + Skia on GPU, 2 processes",vt,162.0,2.38,0.47,6.2,182,17.6,43.8
+"Python + Skia on GPU, 2 processes",none,249.1,1.72,0.47,5.2,178,,43.8
+Swift + Metal,x264,76.2,4.08,0.11,42.7,678,26.3,37.5
+Swift + Metal,vt,198.0,1.71,0.16,0.4,65,25.1,37.5
+Swift + Metal,none,1903.5,0.29,0.11,0.2,56,,37.5
+Rust + vello + wgpu,x264,68.9,4.4,0.02,46.9,818,26.5,35.8
+Rust + vello + wgpu,vt,174.4,1.77,0.02,4.5,200,17.5,35.8
+Rust + vello + wgpu,none,632.1,0.52,0.02,2.4,126,,35.8
+"Godot 4.4, Movie Maker",x264,18.0,17.74,1.03,63.2,677,26.6,38.2
+"Godot 4.4, Movie Maker",vt,20.4,15.77,1.02,21.6,348,17.5,38.2
+"Godot 4.4, raw frames to ffmpeg",x264,45.4,7.69,1.04,55.3,727,26.2,38.2
+"Godot 4.4, raw frames to ffmpeg",vt,83.1,4.68,1.03,11.7,347,17.5,38.2
+"Godot 4.4, raw frames to ffmpeg",none,109.3,3.82,1.04,9.6,347,,38.2
+"Browser, Canvas + WebGL2",webcodecs,195.7,3.16,0.82,3.5,276,25.3,40.5
+"Browser, Canvas + WebGL2",x264,61.0,6.14,0.8,52.8,873,26.3,40.5
+"Browser, Canvas + WebGL2",none,406.1,2.14,0.79,2.4,195,,40.5
+"Browser, screenshots, 1 page",screenshot,35.4,9.62,0.79,61.3,662,26.6,40.5
+"Browser, screenshots, 4 pages",screenshot,36.8,9.82,1.0,65.3,371,32.9,40.5
+"Browser, screenshots, 8 pages",screenshot,32.5,11.03,1.2,68.3,334,38.2,40.5
