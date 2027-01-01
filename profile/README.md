@@ -10,6 +10,12 @@ How many Kazakh passages fit in 128 tokens? Out of 488, **52** fit with Qwen3.5-
 
 The [reading experiment](https://github.com/talentlesssghoul/kazakh-llm-lab/blob/main/METHODS.md#reading-and-instruction-language) uses 300 Kazakh questions. Change only the instruction language and see which answers improved and which got worse.
 
+## [Vetka](https://github.com/Talentless-Studio/vetka)
+
+**Can you still reach the lighthouse after a price change?** The ticket now costs two coins. Your old save puts you on the island with one coin. The only job is back on the pier.
+
+[Load the stranded save](https://talentless-studio.github.io/vetka/?lang=en#beacon) or [compare all 10 saves](https://talentless-studio.github.io/vetka/?lang=en#lab) in your browser. Tick **Apply migration**. Lost goals drop from 2 to 0, but two routes still take longer.
+
 ## Engineering notes
 
 - [Strings against numbers in Node and Rust, and SQLite 3.54 planning cached queries again](https://github.com/Talentless-Studio/.github/tree/main/engineering/rust-node) · Two benchmarks to run on your machine · [Article in Russian](https://talentless.studio/research/rust-ili-node/)
